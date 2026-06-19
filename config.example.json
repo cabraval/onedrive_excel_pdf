@@ -1,0 +1,33 @@
+{
+  "one_drive_origen": "C:/Users/TU_USUARIO/OneDrive/Carpeta Excel",
+  "carpeta_salida": "C:/Users/TU_USUARIO/OneDrive/Carpeta PDF",
+  "firma_imagen": "C:/Users/TU_USUARIO/OneDrive/Firmas/firma.png",
+  "copiar_excel_original": true,
+  "incluir_subcarpetas": false,
+  "salida_en_una_carpeta": false,
+  "nombre_archivo_con_ruta": false,
+  "sobrescribir": true,
+  "formatos_excel": [".xlsx", ".xlsm", ".xls", ".xlsb"],
+  "pdf": {
+    "solo_primera_hoja": true,
+    "orientacion": "horizontal",
+    "papel": "carta",
+    "ajustar_a_una_pagina": true,
+    "usar_area_usada": true,
+    "margenes_pulgadas": {
+      "izquierdo": 0.25,
+      "derecho": 0.25,
+      "superior": 0.75,
+      "inferior": 0.75,
+      "encabezado": 0.3,
+      "pie": 0.3
+    },
+    "firma": {
+      "habilitada": true,
+      "ubicacion": "pie_derecha",
+      "ancho_puntos": 120,
+      "alto_puntos": 45,
+      "fila_debajo_del_encabezado": 1
+    }
+  }
+}
